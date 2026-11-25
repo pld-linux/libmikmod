@@ -15,12 +15,12 @@ Summary(pt_BR.UTF-8):	Biblioteca de som libmikmod
 Summary(ru.UTF-8):	Звуковая библиотека libmikmod
 Summary(uk.UTF-8):	Звукова бібліотека libmikmod
 Name:		libmikmod
-Version:	3.3.12
+Version:	3.3.16
 Release:	1
 License:	LGPL v2+
 Group:		Libraries
 Source0:	https://downloads.sourceforge.net/mikmod/%{name}-%{version}.tar.gz
-# Source0-md5:	808610de0f8b5b716f9836b4e87ac1bb
+# Source0-md5:	6b3b10f48986c542263ce6e653a24b2e
 Patch0:		%{name}-info.patch
 URL:		https://mikmod.sourceforge.net/
 %{?with_openal:BuildRequires:	OpenAL-devel}
